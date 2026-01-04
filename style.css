@@ -1,0 +1,103 @@
+
+li:nth-child(odd) {
+  background-color: #f0f0f0;
+}
+
+li:nth-child(even) {
+  background-color: #e0e0e0;
+}
+
+
+.item:nth-child(3n + 1) {
+  background-color: rebeccapurple;
+  color: white;
+}
+
+.item:nth-child(3n + 2) {
+  background-color: darkcyan;
+  color: white;
+}
+
+.item:nth-child(3n + 3) {
+  background-color: lightskyblue;
+  color: black;
+}
+
+
+li::before {
+  content: "• ";
+  color: #007acc;
+  font-weight: bold;
+  margin-right: 8px;
+}
+p::first-letter {
+  font-size: 2em;
+  font-weight: bold;
+  color: #d35400;
+}
+
+a::after {
+  content: " (" attr(href) ")";
+  font-size: 0.8em;
+  color: #666;
+  margin-left: 4px;
+}
+
+
+.progbar {
+  display: block;
+  width: 100%;
+  height: 6px;
+  background: #d6d7d9;
+  border-radius: 3px;
+  position: relative;
+  margin-bottom: 1em;
+}
+
+.progbar::before {
+  content: "👌";
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #7dd898;
+  position: absolute;
+  top: -9px;
+  left: 49%;
+}
+
+.progbar::after {
+  content: "🔫";
+  display: block;
+  width: 50%;
+  height: 100%;
+  background-color: #5ece7f;
+  border-radius: inherit;
+}
+
+
+button:not(:disabled) {
+  background-color: #007acc;
+  color: white;
+}
+:is(h1, h2, h3) {
+  margin-bottom: 0.5em;
+}
+
+
+article:target::before {
+  content: "🎯 It's me you're looking for...";
+  display: block;
+  color: #e74c3c;
+  font-weight: bold;
+  margin-bottom: 0.5em;
+}
+
+li {
+  list-style-type: square;
+}
+
+li::marker {
+  color: #27ae60;
+  font-size: 1.2em;
+}
